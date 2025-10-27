@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'CrimsonCurse';
+  src: url('/public/fonts/CrimsonCurse.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* optional metal-like fallback for safety */
+.font-metal {
+  font-family: 'CrimsonCurse', 'UnifrakturCook', 'Cinzel Decorative', serif;
+}
