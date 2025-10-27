@@ -12,29 +12,14 @@ export default function HomePage() {
 
       {/* HERO SECTION */}
       <section className="relative flex flex-col items-center justify-center min-h-screen text-center px-6">
-        <motion.h1
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.2 }}
-          className="text-6xl md:text-8xl font-metal text-blue-400 drop-shadow-[0_0_20px_#1e90ff] tracking-widest select-none"
-        >
+        <motion.h1 className="text-6xl md:text-8xl font-metal text-blue-400 drop-shadow-[0_0_20px_#1e90ff] tracking-widest select-none">
           FROZEN IN FEAR
         </motion.h1>
 
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1 }}
-          className="mt-6 text-lg md:text-2xl text-gray-400 italic tracking-widest"
-        ></motion.p>
+        <motion.p className="mt-6 text-lg md:text-2xl text-gray-400 italic tracking-widest"></motion.p>
 
         {/* CTA Buttons */}
-        <motion.div
-          className="mt-10 flex flex-wrap gap-6 justify-center"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.5 }}
-        >
+        <motion.div className="mt-10 flex flex-wrap gap-6 justify-center">
           <a
             href="#tour"
             className="group relative inline-flex items-center gap-2 border border-blue-500 px-6 py-3 text-blue-400 font-bold uppercase tracking-widest hover:bg-blue-500 hover:text-black transition-all"
@@ -74,19 +59,11 @@ export default function HomePage() {
         id="album"
         className="relative max-w-6xl mx-auto py-28 px-6 text-center"
       >
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="text-5xl font-metal text-blue-400 mb-10"
-        >
+        <motion.h2 className="text-5xl font-metal text-blue-400 mb-10">
           Latest Album: “Cathedral of Rot”
         </motion.h2>
 
         <motion.img
-          initial={{ opacity: 0, scale: 0.9 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.7 }}
           src="https://i.imgur.com/kwHZdT8.jpeg"
           alt="Cathedral of Ice Album Cover"
           className="mx-auto w-72 rounded-xl shadow-lg shadow-blue-900/50 border border-blue-900/70 hover:scale-105 transition-transform"
