@@ -5,7 +5,7 @@ export default function HomePage() {
   return (
     <main className="relative min-h-screen bg-linear-to-b from-black via-[#0a0a0a] to-[#111] text-gray-200 overflow-hidden">
       {/* Background Noise / Texture */}
-      <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 pointer-events-none" />
+      <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-30 pointer-events-none" />
 
       {/* Frost Overlay */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,140,255,0.1),transparent_70%)] blur-3xl" />
