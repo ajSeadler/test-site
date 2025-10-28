@@ -14,14 +14,14 @@ export default function DeathMetalNavbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 z-50 w-full border-b border-blue-900/40 bg-linear-to-b from-black to-[#0a0a0a] backdrop-blur-sm shadow-lg shadow-blue-900/20">
+    <header className="fixed top-0 left-0 z-50 w-full border-b border-blue-900/40 bg-linear-to-b from-black to-[#000000] backdrop-blur-sm shadow-lg shadow-blue-900/20">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* LOGO */}
         <motion.h1
           className="font-black text-3xl uppercase tracking-widest text-blue-600 select-none"
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
-          whileHover={{ textShadow: "0 0 8px #ff0000" }}
+          whileHover={{ textShadow: "0 0 8px #fff" }}
         >
           <span className="font-metal text-blue-700 animate-pulse">
             FROZEN IN FEAR{" "}
